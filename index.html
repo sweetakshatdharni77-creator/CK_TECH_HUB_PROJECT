@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Generalist Portfolio | CK Tech Hub</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card-bg: #161b22;
+      --border: #30363d;
+      --text: #c9d1d9;
+      --text-heading: #ffffff;
+      --accent: #58a6ff;
+      --accent-glow: rgba(88, 166, 255, 0.15);
+      --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background-color: var(--bg); color: var(--text); font-family: var(--font-main); line-height: 1.6; padding-bottom: 40px; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      position: sticky; top: 0;
+      background-color: rgba(13, 17, 23, 0.9);
+      backdrop-filter: blur(10px); z-index: 100;
+    }
+
+    nav { display: flex; justify-content: space-between; align-items: center; height: 70px; }
+    .logo { font-size: 1.2rem; font-weight: 700; color: var(--text-heading); text-decoration: none; }
+    .logo span { color: var(--accent); }
+    .nav-links { display: flex; gap: 15px; list-style: none; }
+    .nav-links a { color: var(--text); text-decoration: none; font-size: 0.9rem; }
+    .nav-links a:hover { color: var(--accent); }
+
+    .hero { padding: 70px 0 50px; text-align: left; }
+    .badge { display: inline-block; padding: 4px 12px; background: var(--accent-glow); color: var(--accent); border: 1px solid var(--accent); border-radius: 20px; font-size: 0.85rem; font-weight: 600; margin-bottom: 16px; }
+    .hero h1 { font-size: 2.5rem; color: var(--text-heading); margin-bottom: 16px; }
+    .hero p { font-size: 1.1rem; max-width: 650px; margin-bottom: 25px; }
+
+    .btn-group { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 10px 20px; border-radius: 6px; font-weight: 600; text-decoration: none; font-size: 0.9rem; cursor: pointer; }
+    .btn-primary { background-color: var(--accent); color: #000; border: none; }
+    .btn-secondary { border: 1px solid var(--border); color: var(--text); }
+
+    section { padding: 40px 0; border-bottom: 1px solid var(--border); }
+    section h2 { font-size: 1.6rem; color: var(--text-heading); margin-bottom: 20px; border-left: 4px solid var(--accent); padding-left: 10px; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 20px; }
+    .card h3 { color: var(--text-heading); margin-bottom: 8px; font-size: 1.1rem; }
+    .card .sub { color: var(--accent); font-size: 0.85rem; margin-bottom: 10px; display: block; }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .tag { background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border); font-size: 0.75rem; padding: 2px 8px; border-radius: 4px; }
+
+    .contact-form { display: flex; flex-direction: column; gap: 12px; max-width: 500px; margin-bottom: 20px; }
+    .contact-form input, .contact-form textarea { background: var(--card-bg); border: 1px solid var(--border); color: var(--text); padding: 12px; border-radius: 6px; font-family: inherit; }
+
+    .social-links { display: flex; gap: 15px; margin-top: 15px; }
+    .social-links a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+
+    footer { text-align: center; padding-top: 30px; font-size: 0.85rem; color: #8b949e; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="logo">Portfolio<span>.AI</span></a>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    
+    <!-- Hero Section -->
+    <div class="hero">
+      <span class="badge">CK Tech Hub - AI Generalist Student</span>
+      <h1>Hi, I'm [AKSHAT SHARMA]</h1>
+      <p>An aspiring AI Generalist specializing in building autonomous workflows, LLM applications, and intelligent systems.</p>
+      <div class="btn-group">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <!-- Resume Download Button -->
+        <a href="resume.pdf" download class="btn btn-secondary">📥 Download Resume</a>
+      </div>
+    </div>
+
+    <!-- About Me -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am an AI Generalist trained at CK Tech Hub, capable of bridging complex AI capabilities—such as prompt engineering, autonomous agents, and workflow automation—into real-world, production-ready web and messaging tools.</p>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <h2>Education</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>AI Generalist Program</h3>
+          <span class="sub">CK Tech Hub | 2026</span>
+          <p>Comprehensive training covering AI workflow automation (n8n), Telegram Bot integration, LLM Prompting, and web development.</p>
+        </div>
+        <div class="card">
+          <h3>Bachelor's Degree / Diploma</h3>
+          <span class="sub">Guru Nanak Dev Engineering College| 2027</span>
+          <p>Relevant coursework in Computer Science, Logic, and Technology Fundamentals.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>AI & Automation</h3>
+          <p>LLMs (Gemini, OpenAI), n8n Workflows, Agent Building, Telegram API, Prompt Engineering.</p>
+        </div>
+        <div class="card">
+          <h3>Web Development</h3>
+          <p>HTML5, CSS3, JavaScript, Responsive UI Design, GitHub & Deployment.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="card">
+        <h3>AI Solutions Intern / Developer</h3>
+        <span class="sub">Capstone Project - CK Tech Hub | 2026</span>
+        <p>Built multi-component capstone projects including portfolio sites, business web pages, and automated Telegram AI agents integrated with calendar booking APIs.</p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        
+        <!-- Project 1: Lab Automation -->
+        <div class="card">
+          <h3>1. Lab Automation System</h3>
+          <span class="sub">C++, Arduino, ESP8266</span>
+          <p>
+            Developed an automated lab monitoring and management system for improving efficiency and accuracy. 
+            Integrated sensors and automation techniques for real-time data collection and equipment monitoring, 
+            reducing manual effort and improving system reliability through automated workflows.
+          </p>
+          <div class="tags">
+            <span class="tag">C++</span>
+            <span class="tag">Arduino</span>
+            <span class="tag">ESP8266</span>
+            <span class="tag">IoT</span>
+          </div>
+        </div>
+
+        <!-- Project 2: Heart Attack Risk Prediction -->
+        <div class="card">
+          <h3>2. Heart Attack Risk Prediction</h3>
+          <span class="sub">Python, Scikit-learn, Pandas, NumPy, Matplotlib</span>
+          <p>
+            Built a classification model to predict heart attack risk. Performed Exploratory Data Analysis (EDA) to identify key health indicators, 
+            applied machine learning algorithms for prediction, and evaluated model performance using classification metrics.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">EDA</span>
+          </div>
+        </div>
+
+        <!-- Project 3: Election Prediction Model -->
+        <div class="card">
+          <h3>3. Election Prediction Model (Exit Poll Analysis)</h3>
+          <span class="sub">Python, Scikit-learn, Pandas, NumPy, Matplotlib</span>
+          <p>
+            Developed a machine learning model to predict voter preferences using survey data of 1,525 voters. 
+            Performed data preprocessing (encoding, scaling), trained models including Logistic Regression, Decision Tree, and Random Forest, and evaluated accuracy with confusion matrices and cross-validation.
+          </p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Random Forest</span>
+            <span class="tag">Data Preprocessing</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+      
+        
+        
+        
+    <!-- Services -->
+    <section id="services">
+      <h2>Services Provided</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>AI Automation Setup</h3>
+          <p>Integrating n8n workflows with OpenAI/Gemini APIs to automate manual business processes.</p>
+        </div>
+        <div class="card">
+          <h3>Custom Web Solutions</h3>
+          <p>Building clean, responsive, and performant web interfaces for personal or business needs.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Achievements -->
+    <section id="certifications">
+      <h2>Certifications & Achievements</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>AI Generalist Program Certificate</h3>
+          <span class="sub">CK Tech Hub | Issued Aug 2026</span>
+        </div>
+        <div class="card">
+          <h3>Capstone Project Completion</h3>
+          <span class="sub">Completed 3 full-stack projects including live deployment & repository submission.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials">
+      <h2>Testimonials</h2>
+      <div class="card">
+        <p><em>"Akshat Sharma demonstrated exceptional capabilities in combining AI API integrations with clean, practical frontend code during the AI Generalist training program."</em></p>
+        <span class="sub" style="margin-top:10px;">— CK Tech Hub Instructor</span>
+      </div>
+    </section>
+
+    <!-- Contact & Social Media Links -->
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      
+      <p style="margin-bottom: 15px;">
+        📍 <strong>Location:</strong> Ludhiana, India<br>
+        📧 <strong>Email:</strong> <a href="mailto:sharmaaksha0t@gmail.com" style="color: var(--accent);">sharmaaksha0t@gmail.com</a><br>
+        📞 <strong>Phone:</strong> <a href="tel:7527060097" style="color: var(--accent);">+91 7527060097</a>
+      </p>
+
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+
+      <h3 style="margin-top: 20px;">Connect On Social Media</h3>
+      <div class="social-links">
+        <a href="https://github.com/sweetakshatdharni77-creator" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/akshat-sharma-096732408" target="_blank">LinkedIn</a>
+        <a href="https://instagram.com/akshat00_" target="_blank">Instagram</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2026 Akshat Sharma. All Rights Reserved. Submitted for CK Tech Hub Final Project.</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
